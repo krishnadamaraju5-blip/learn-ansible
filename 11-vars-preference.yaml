@@ -12,7 +12,7 @@
 
   tasks:
     - name: to check preference for variables
-      vars:
-        course: "ansible from task"
+      # vars:
+      #   course: "ansible from task"
       debug:
         msg: "Hi, I am learning {{ course }}"
