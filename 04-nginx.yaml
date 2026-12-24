@@ -2,8 +2,15 @@
   hosts: frontend
   become: yes
   tasks:
-   - name: start nginx
-     ansible.builtin.package:
-         name: nginx 
-         state: present
+    - name: Install nginx
+      ansible.builtin.package:
+        name: nginx
+        state: present
 
+    - name: enable and start nginx
+      ansible.builtin.service:
+        name: nginx
+        enabled: yes
+        state: started
+
+        
