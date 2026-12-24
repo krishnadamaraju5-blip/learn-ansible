@@ -1,8 +1,8 @@
 - name: demo on preference for variables
   hosts: local
   connection: local
-  vars:
-    course: "ansible from play"
+  # vars:
+  #   course: "ansible from play"
   # vars_files:
   #   - course.yaml
   # vars_prompt:
