@@ -3,12 +3,12 @@
   connection: local
   vars:
     course: "ansible from play"
-  vars_files:
-    - course.yaml
-  vars_prompt:
-    - name: course
-      prompt: Please enter your course
-      private: false
+  # vars_files:
+  #   - course.yaml
+  # vars_prompt:
+  #   - name: course
+  #     prompt: Please enter your course
+  #     private: false
 
   tasks:
     - name: to check preference for variables
