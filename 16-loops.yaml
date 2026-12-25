@@ -4,7 +4,7 @@
   tasks:
     - name: print the names
       debug:
-        msg: Hi "{{ item }}"
+        msg: "Hi {{ item }}"
     loop: 
       - John
       - Ravi
