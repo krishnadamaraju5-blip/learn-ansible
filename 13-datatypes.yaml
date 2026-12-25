@@ -1,0 +1,26 @@
+- name: Demo on datatypes
+  hosts: local
+  connection: local
+  vars:
+    course: "Aiops with DevOps on AWS" #String
+    duration_in_hrs: 150 #number
+    is_live_session: true #boolean
+    topics: #list
+      - Linux
+      - Shell
+      - Ansible
+      - Terraform
+    more_detailed_information:
+      trainer: shashank
+      months: 4
+    exact_duration_in_months: 4.5
+  tasks:
+    - name: print the datatypes
+      debug:
+        msg: |
+        course: "{{ course }} : {{ course | type_debug }}"
+        duration_in_hrs: "{{ duration_in_hrs }} : {{ duration_in_hrs | type_debug }}"
+        is_live_session: "{{ is_live_session }} : {{ is_live_session | type_debug }}"
+        topics: "{{ topics }} : {{ topics | type_debug }}"
+        more_detailed_information: "{{ more_detailed_information }} : {{ more_detailed_information | type_debug }}"
+        exact_duration_in_months: "{{ exact_duration_in_months }} : {{ exact_duration_in_months | type_debug }}"
