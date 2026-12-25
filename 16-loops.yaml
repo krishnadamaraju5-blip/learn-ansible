@@ -1,12 +1,12 @@
 - name: demo on loops
   hosts: local
-  connection: local 
+  connection: local
   tasks:
     - name: print the names
       debug:
         msg: "Hi {{ item }}"
-    loop: 
-      - John
-      - Ravi
-      - Shashank
-      - Rupa
+      loop:
+        - John
+        - Ravi
+        - Shashank
+        - Rupa
