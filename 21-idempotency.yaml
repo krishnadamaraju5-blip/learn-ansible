@@ -1,0 +1,7 @@
+- name: create user 
+  hosts: local
+  connection: local
+  tasks:
+    - name: create user
+      user:
+        name: roboshop # this is user creation module for ansible
