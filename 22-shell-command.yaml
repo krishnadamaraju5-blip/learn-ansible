@@ -6,3 +6,7 @@
      #command: "cat /etc/passwd | grep ec2-user" # here we used pipe so command module wont work
       shell: "cat /etc/passwd | grep ec2-user"
       register: ec2_user_output
+
+    - name: print the ec2_user_output
+      debug:
+        msg: "{{ ec2_user_output }}"
