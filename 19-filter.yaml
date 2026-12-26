@@ -25,3 +25,9 @@
         var: names_convert
       vars:
         names_convert: "{{ names | join(' ')  }}"
+
+    - name:
+      debug:
+        var: lower_case
+      vars:
+        lower_case: "{{ topic | lower }}"
