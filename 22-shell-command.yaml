@@ -3,5 +3,6 @@
   connection: local
   tasks:
     - name: test the command module
-      command: "cat /etc/passwd | grep ec2-user"
+     #command: "cat /etc/passwd | grep ec2-user" # here we used pipe so command module wont work
+      shell: "cat /etc/passwd | grep ec2-user"
       register: ec2_user_output
