@@ -17,4 +17,4 @@
 
     - name: print the file output
       debug:
-        msg: {{ files_output }}
+        msg: "{{ files_output }}"
