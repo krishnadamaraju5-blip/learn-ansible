@@ -9,7 +9,7 @@
       - Mettukuru
     topic: "ANSIBLE"
     duration: "4"
-    tasks:
-      - name: print the names
-        debug:
-          msg: "Hi {{ person_name | default('Ramesh') }}" 
+  tasks:
+    - name: print the names
+      debug:
+        msg: "Hi {{ person_name | default('Ramesh') }}"
