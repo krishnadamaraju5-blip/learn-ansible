@@ -1,0 +1,13 @@
+- name: create user
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+    - name: Check roboshop user exists or not
+      command: id roboshop # Linux command, when there is no ansible module exist
+      register: user_output # Here what happens is once the above command id roboshop is execute the output will be stored in user_output that is why we use register keyword
+      ignore_errors: true
+
+    - name:
+      debug:
+        msg: "{{ user_output }}"
