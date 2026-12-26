@@ -26,8 +26,19 @@
       vars:
         names_convert: "{{ names | join(' ')  }}"
 
+    # convert the topic into lowercase
     - name:
       debug:
         var: lower_case
       vars:
         lower_case: "{{ topic | lower }}"
+
+    # convert the string into int
+
+    - name:
+      debug:
+        var: str_int
+      vars:
+        str_int: "{{ duration | int }}"
+
+    
