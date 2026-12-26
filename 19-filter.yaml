@@ -7,9 +7,9 @@
       - Sivakumar
       - Reddy
       - Mettukuru
-    topic: ANSIBLE
+    topic: "ANSIBLE"
     duration: "4"
-  tasks:
-    - name: print the name
+    tasks:
+      - name: print the names
         debug:
-          msg: "Hi {{ person_name | default('Ramesh')}}"
+          msg: "Hi {{ person_name | default('Ramesh') }}" 
