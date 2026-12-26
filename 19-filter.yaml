@@ -17,3 +17,11 @@
     - name:
       debug:
         msg: "Hi {{ topics | split (', ')}}"
+
+    # convert list to string
+
+    - name:
+      debug:
+        var: names_convert
+      vars:
+        names_convert: "{{ names | join(' ')  }}"
